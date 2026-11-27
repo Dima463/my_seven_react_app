@@ -1,0 +1,24 @@
+﻿.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: #1e293b; border-bottom: 1px solid #334155; }
+.navbar__brand { font-size: 1.25rem; font-weight: 700; color: #38bdf8; }
+.navbar__links { display: flex; gap: 1rem; }
+.nav-link { color: #cbd5e1; text-decoration: none; padding: 0.45rem 0.9rem; border-radius: 8px; }
+.nav-link.active { background: #0284c7; color: #fff; }
+.container { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; }
+.page__title { margin-bottom: 1.5rem; }
+.search-form { display: flex; gap: 0.75rem; margin-bottom: 2rem; }
+.search-form__input { flex: 1; padding: 0.75rem 1rem; border-radius: 8px; border: 1px solid #334155; background: #1e293b; color: #fff; }
+.search-form__btn { padding: 0.75rem 1.5rem; border-radius: 8px; border: none; background: #0284c7; color: #fff; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
+.movies-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1.5rem; }
+.movie-card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; }
+.movie-card:hover { border-color: #38bdf8; }
+.movie-card__link { text-decoration: none; color: inherit; display: block; }
+.movie-card__poster { width: 100%; aspect-ratio: 2/3; object-fit: cover; display: block; }
+.movie-card__info { padding: 1rem; }
+.movie-card__info p { color: #94a3b8; font-size: 0.875rem; margin-top: 0.25rem; }
+.back-btn { background: #334155; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 8px; cursor: pointer; margin-bottom: 1.5rem; }
+.details-card { display: grid; grid-template-columns: 280px 1fr; gap: 2rem; background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 1.5rem; }
+.details-card__poster { width: 100%; border-radius: 10px; }
+.details-card__plot { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #334155; color: #cbd5e1; }
+.status-msg { padding: 1rem; background: #1e293b; border-radius: 8px; color: #94a3b8; margin-bottom: 1rem; }
+.status-msg.error { border: 1px solid #ef4444; color: #fca5a5; }
+.not-found { text-align: center; padding: 4rem 1rem; }
